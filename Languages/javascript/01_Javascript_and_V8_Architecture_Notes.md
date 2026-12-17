@@ -73,14 +73,14 @@
 ---
 
 ## JavaScript V8 Engine – Execution Flow
-### 1. Source Code: The JavaScript code is written by the developer.
-### 2. Parsing: V8's parser reads the source code and checks its syntax.
-### 3. AST (Abstract Syntax Tree): The parser converts the source code into an AST.
-### 4. Ignition: V8's Ignition interpreter uses the AST to generate and execute Bytecode.
-### 5. Runtime Feedback: While executing the Bytecode, V8 collects information about how the code behaves, such as data types and frequently executed functions.
-### 6. Optimization Decision: Based on runtime feedback, V8 decides whether the code needs optimization.
-### 7. Maglev / TurboFan: If optimization is needed, V8 may use Maglev or TurboFan to convert the code into optimized machine code.
-### 8. Machine Code Execution: The CPU executes the machine code and produces the output.
+1. Source Code: The JavaScript code is written by the developer.
+2. Parsing: V8's parser reads the source code and checks its syntax.
+3. AST (Abstract Syntax Tree): The parser converts the source code into an AST.
+4. Ignition: V8's Ignition interpreter uses the AST to generate and execute Bytecode.
+5. Runtime Feedback: While executing the Bytecode, V8 collects information about how the code behaves, such as data types and frequently executed functions.
+6. Optimization Decision: Based on runtime feedback, V8 decides whether the code needs optimization.
+7. Maglev / TurboFan: If optimization is needed, V8 may use Maglev or TurboFan to convert the code into optimized machine code.
+8. Machine Code Execution: The CPU executes the machine code and produces the output.
 
 ### 2️⃣ Key Rule (MOST IMPORTANT)
 
